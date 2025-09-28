@@ -1,0 +1,56 @@
+.student-dashboard-container {
+  padding: 40px;
+  min-height: 100vh;
+  background: linear-gradient(to right, #8e2de2, #4a00e0);
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+.student-title {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.student-dashboard-cards {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.student-left,
+.student-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+.progress-chart {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 30px;
+  backdrop-filter: blur(8px);
+}
+
+.my-courses {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 30px;
+  backdrop-filter: blur(8px);
+}
+
+.my-courses ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.my-courses li {
+  background-color: rgba(255, 255, 255, 0.2);
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+}

@@ -1,0 +1,71 @@
+/* TeacherSection.css */
+
+.teacher-section {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f7f1ff; /* light purple background */
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(128, 0, 128, 0.2);
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #5e2b97; /* Deep purple */
+  margin-bottom: 1.5rem;
+  text-align: center;
+  border-bottom: 2px solid #b388eb;
+  padding-bottom: 0.5rem;
+}
+
+.student-card {
+  background-color: #ffffff;
+  border: 2px solid #d1b3ff;
+  border-radius: 15px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.student-card:hover {
+  background-color: #f0e6ff;
+  transform: translateY(-3px);
+}
+
+.student-info {
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  background-color: #b388eb;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+}
+
+.details .name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #4b0082;
+}
+
+.attendance-badge {
+  background-color: #d1b3ff;
+  color: #4b0082;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}

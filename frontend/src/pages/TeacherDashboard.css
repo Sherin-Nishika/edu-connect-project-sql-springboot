@@ -1,0 +1,17 @@
+/* src/styles/TeacherDashboard.css */
+
+.teacher-dashboard-container {
+  padding: 2rem;
+  background: linear-gradient(to right, #7b2cbf, #9d4edd); /* Purple gradient */
+  min-height: 100vh;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.teacher-dashboard-title {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}

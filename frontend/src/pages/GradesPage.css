@@ -1,0 +1,42 @@
+/* src/pages/GradesPage.css */
+
+.grades-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: linear-gradient(to right, #e0f7fa, #f1f8e9);
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.grades-title {
+  text-align: center;
+  color: #00796b;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.grade-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.grade-table th,
+.grade-table td {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.grade-table th {
+  background-color: #00796b;
+  color: white;
+}
+
+.grade-table tr:hover {
+  background-color: #f1f1f1;
+}

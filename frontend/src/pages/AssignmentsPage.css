@@ -1,0 +1,46 @@
+.assignments-container {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  min-height: 100vh;
+  padding: 50px 20px;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.assignments-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.assignments-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+.assignments-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.assignments-table th, .assignments-table td {
+  padding: 15px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 1.1rem;
+}
+
+.assignments-table th {
+  background-color: rgba(255, 255, 255, 0.15);
+  font-weight: bold;
+}
+
+.assignments-table tr:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: 0.3s;
+}

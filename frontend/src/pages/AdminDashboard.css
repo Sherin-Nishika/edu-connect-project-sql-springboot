@@ -1,0 +1,80 @@
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(to right, #2b5876, #4e4376);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 40px;
+  margin-left: 0;
+  color: white;
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dashboard-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #ffffff;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.dashboard-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 30px;
+  justify-content: center;
+}
+
+.dashboard-card {
+  flex: 1;
+  min-width: 280px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 24px;
+  backdrop-filter: blur(12px);
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+.card-green {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+
+.card-yellow {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+.dashboard-card h5 {
+  margin-bottom: 12px;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.dashboard-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
